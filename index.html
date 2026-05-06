@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>식단 기반 당뇨 위험 경고</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="data-sidebar">
+        <details class="data-drawer">
+          <summary>Data</summary>
+          <div class="data-drawer-body">
+            <section class="drawer-block medical-note" aria-label="medical disclaimer">
+              본 결과는 진단이 아니라 식단 기반 위험 추정입니다. 당뇨병 진단은 A1C, 공복혈당,
+              경구당부하검사 같은 혈액검사와 의료진 평가가 필요합니다.
+            </section>
+
+            <section class="drawer-block quality-panel">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">Data Quality</p>
+                  <h2>데이터 품질</h2>
+                </div>
+              </div>
+
+              <div id="qualityList" class="quality-list empty-state">
+                선택된 음식이 없으면 데이터 품질 정보가 여기에 표시됩니다.
+              </div>
+            </section>
+
+            <section class="drawer-block source-panel">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">Sources</p>
+                  <h2>데이터 출처 및 해석 주의</h2>
+                </div>
+              </div>
+              <div class="source-copy">
+                <p>
+                  한국 음식 영양 성분 참고: Korean Food Composition Table / Rural
+                  Development Administration
+                </p>
+                <p>
+                  일반 및 서양 음식 영양 성분 참고: USDA FoodData Central
+                </p>
+                <p>
+                  혈당 반응 참고 데이터: University of Sydney International GI Database
+                </p>
+                <p>
+                  직접 혈당 반응 데이터가 없는 경우 유사 식품의 값을 바탕으로 추정했으며,
+                  단일 수치만으로 판단하지 않고 전체 영양, 당류, 식이섬유, 열량, 지방을 함께 봅니다.
+                </p>
+              </div>
+            </section>
+          </div>
+        </details>
+      </aside>
+
+      <header class="hero">
+        <h1 class="hero-title" aria-label="경고 당뇨">경고 당뇨</h1>
+      </header>
+
+      <main class="dashboard">
+        <section class="panel profile-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">0. Profile</p>
+              <h2>기본 정보</h2>
+            </div>
+            <p class="section-note">성별, 신장, 몸무게는 식단 경고 해석을 더 구체화하는 참고값입니다.</p>
+          </div>
+
+          <div class="profile-grid">
+            <label class="field">
+              <span>성별</span>
+              <select id="genderInput">
+                <option value="unspecified">선택 안 함</option>
+                <option value="female">여성</option>
+                <option value="male">남성</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>신장 (cm)</span>
+              <input id="heightInput" type="number" min="100" max="250" placeholder="예: 170" />
+            </label>
+            <label class="field">
+              <span>몸무게 (kg)</span>
+              <input id="weightInput" type="number" min="20" max="300" placeholder="예: 68" />
+            </label>
+          </div>
+        </section>
+
+        <section class="panel search-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">1. Daily Meals</p>
+              <h2>오늘 먹은 음식</h2>
+            </div>
+            <p class="section-note">아침, 점심, 저녁, 기타에 먹은 음식을 직접 입력합니다.</p>
+          </div>
+
+          <div id="mealInputs" class="meal-input-grid">
+            <label class="field meal-text-field">
+              <span>아침</span>
+              <textarea
+                id="mealInputBreakfast"
+                rows="5"
+                placeholder="예: 현미밥, 미역국, 아메리카노"
+              ></textarea>
+              <div id="mealSuggestionsBreakfast" class="meal-suggestions"></div>
+            </label>
+            <label class="field meal-text-field">
+              <span>점심</span>
+              <textarea
+                id="mealInputLunch"
+                rows="5"
+                placeholder="예: 비빔밥, 김치찌개"
+              ></textarea>
+              <div id="mealSuggestionsLunch" class="meal-suggestions"></div>
+            </label>
+            <label class="field meal-text-field">
+              <span>저녁</span>
+              <textarea
+                id="mealInputDinner"
+                rows="5"
+                placeholder="예: 라면, 콜라"
+              ></textarea>
+              <div id="mealSuggestionsDinner" class="meal-suggestions"></div>
+            </label>
+            <label class="field meal-text-field">
+              <span>기타</span>
+              <textarea
+                id="mealInputOther"
+                rows="5"
+                placeholder="예: 바나나, 단백질바, 요거트"
+              ></textarea>
+              <div id="mealSuggestionsOther" class="meal-suggestions"></div>
+            </label>
+          </div>
+          <div class="entry-note">
+            쉼표 또는 줄바꿈으로 여러 음식을 입력할 수 있습니다. 데이터셋에서 가장 가까운 항목으로 자동 매칭됩니다.
+          </div>
+        </section>
+
+        <section class="panel meal-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">2. Daily Meal List</p>
+              <h2>식사별 입력 목록</h2>
+            </div>
+            <p class="section-note">섭취량 배수를 조절하면 결과가 바로 갱신됩니다.</p>
+          </div>
+
+          <div id="mealList" class="meal-list empty-state">
+            선택된 음식이 없습니다.
+          </div>
+        </section>
+
+        <section class="panel result-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">3. Result</p>
+              <h2>식단 기반 위험 요약</h2>
+            </div>
+            <p class="section-note">
+              Low / Caution / High는 식단 패턴 경고이며 의학적 진단이 아닙니다.
+            </p>
+          </div>
+
+          <div id="riskCard" class="risk-card risk-low">
+            <div>
+              <p class="risk-label">오늘 식단 경고</p>
+              <h3 id="riskLevel">Low</h3>
+              <p id="riskSummary">
+                이대로 유지하시면 당신의 오줌을 맑게 유지됩니다.
+              </p>
+            </div>
+            <div class="risk-glance">
+              <p>당류 섭취</p>
+              <strong id="totalSugarHero">0 g</strong>
+            </div>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card">
+              <span>칼로리 비교</span>
+              <strong id="metricKcalComparison">오늘 먹은 칼로리: 0 kcal</strong>
+              <small id="metricKcalComparisonSub" class="metric-subtext">
+                권장 칼로리: 0 kcal / 초과량: 0 kcal / 섭취 비율: 0%
+              </small>
+              <div class="comparison-bar"><div id="metricKcalBar" class="comparison-fill"></div></div>
+            </article>
+            <article class="metric-card">
+              <span>당류 비교</span>
+              <strong id="metricSugarComparison">오늘 먹은 당류: 0 g</strong>
+              <small id="metricSugarComparisonSub" class="metric-subtext">
+                권장 당류 상한: 0 g / 초과량: 0 g / 섭취 비율: 0%
+              </small>
+              <div class="comparison-bar"><div id="metricSugarBar" class="comparison-fill"></div></div>
+            </article>
+            <article class="metric-card">
+              <span>식이섬유 비교</span>
+              <strong id="metricFiberComparison">오늘 먹은 식이섬유: 0 g</strong>
+              <small id="metricFiberComparisonSub" class="metric-subtext">
+                권장 식이섬유: 0 g / 부족량: 0 g / 섭취 비율: 0%
+              </small>
+              <div class="comparison-bar"><div id="metricFiberBar" class="comparison-fill"></div></div>
+            </article>
+            <article class="metric-card">
+              <span>나트륨 비교</span>
+              <strong id="metricSodiumComparison">오늘 먹은 나트륨: 0 mg</strong>
+              <small id="metricSodiumComparisonSub" class="metric-subtext">
+                권장 나트륨 상한: 0 mg / 초과량: 0 mg / 섭취 비율: 0%
+              </small>
+              <div class="comparison-bar"><div id="metricSodiumBar" class="comparison-fill"></div></div>
+            </article>
+            <article class="metric-card">
+              <span>추정 BMI</span>
+              <strong id="metricBmi">-</strong>
+            </article>
+            <article class="metric-card">
+              <span>체격 보정</span>
+              <strong id="metricProfile">없음</strong>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <script type="module" src="./main.js?v=3"></script>
+  </body>
+</html>

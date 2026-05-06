@@ -1,0 +1,3546 @@
+[
+  {
+    "id": "korean_001",
+    "nameKo": "흰쌀밥",
+    "nameEn": "Cooked white rice",
+    "aliases": [
+      "흰쌀밥",
+      "Cooked white rice"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_002",
+    "nameKo": "현미밥",
+    "nameEn": "Cooked brown rice",
+    "aliases": [
+      "현미밥",
+      "Cooked brown rice"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_003",
+    "nameKo": "잡곡밥",
+    "nameEn": "Mixed grain rice",
+    "aliases": [
+      "잡곡밥",
+      "Mixed grain rice"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_004",
+    "nameKo": "검은콩밥",
+    "nameEn": "Rice with black beans",
+    "aliases": [
+      "검은콩밥",
+      "Rice with black beans"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_005",
+    "nameKo": "곤드레밥",
+    "nameEn": "Rice with thistle greens",
+    "aliases": [
+      "곤드레밥",
+      "Rice with thistle greens"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_006",
+    "nameKo": "영양밥",
+    "nameEn": "Nutritious mixed rice",
+    "aliases": [
+      "영양밥",
+      "Nutritious mixed rice"
+    ],
+    "cuisine": "korean",
+    "category": "rice",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_007",
+    "nameKo": "김밥",
+    "nameEn": "Seaweed rice roll",
+    "aliases": [
+      "김밥",
+      "Seaweed rice roll"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_008",
+    "nameKo": "비빔밥",
+    "nameEn": "Bibimbap",
+    "aliases": [
+      "비빔밥",
+      "Bibimbap"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_009",
+    "nameKo": "김치볶음밥",
+    "nameEn": "Kimchi fried rice",
+    "aliases": [
+      "김치볶음밥",
+      "Kimchi fried rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_010",
+    "nameKo": "새우볶음밥",
+    "nameEn": "Shrimp fried rice",
+    "aliases": [
+      "새우볶음밥",
+      "Shrimp fried rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_011",
+    "nameKo": "오므라이스",
+    "nameEn": "Omelet rice",
+    "aliases": [
+      "오므라이스",
+      "Omelet rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_012",
+    "nameKo": "김치찌개",
+    "nameEn": "Kimchi stew",
+    "aliases": [
+      "김치찌개",
+      "Kimchi stew"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_013",
+    "nameKo": "된장찌개",
+    "nameEn": "Soybean paste stew",
+    "aliases": [
+      "된장찌개",
+      "Soybean paste stew"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_014",
+    "nameKo": "순두부찌개",
+    "nameEn": "Soft tofu stew",
+    "aliases": [
+      "순두부찌개",
+      "Soft tofu stew"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_015",
+    "nameKo": "부대찌개",
+    "nameEn": "Army stew",
+    "aliases": [
+      "부대찌개",
+      "Army stew"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_016",
+    "nameKo": "미역국",
+    "nameEn": "Seaweed soup",
+    "aliases": [
+      "미역국",
+      "Seaweed soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_017",
+    "nameKo": "갈비탕",
+    "nameEn": "Beef short rib soup",
+    "aliases": [
+      "갈비탕",
+      "Beef short rib soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_018",
+    "nameKo": "육개장",
+    "nameEn": "Spicy beef soup",
+    "aliases": [
+      "육개장",
+      "Spicy beef soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_019",
+    "nameKo": "라면",
+    "nameEn": "Instant ramen",
+    "aliases": [
+      "라면",
+      "Instant ramen"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_020",
+    "nameKo": "냉면",
+    "nameEn": "Cold buckwheat noodles",
+    "aliases": [
+      "냉면",
+      "Cold buckwheat noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_021",
+    "nameKo": "칼국수",
+    "nameEn": "Knife-cut noodles",
+    "aliases": [
+      "칼국수",
+      "Knife-cut noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_022",
+    "nameKo": "잔치국수",
+    "nameEn": "Banquet noodles",
+    "aliases": [
+      "잔치국수",
+      "Banquet noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_023",
+    "nameKo": "비빔국수",
+    "nameEn": "Spicy mixed noodles",
+    "aliases": [
+      "비빔국수",
+      "Spicy mixed noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_024",
+    "nameKo": "쫄면",
+    "nameEn": "Chewy spicy noodles",
+    "aliases": [
+      "쫄면",
+      "Chewy spicy noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_025",
+    "nameKo": "떡볶이",
+    "nameEn": "Spicy rice cakes",
+    "aliases": [
+      "떡볶이",
+      "Spicy rice cakes"
+    ],
+    "cuisine": "korean",
+    "category": "street-food",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_026",
+    "nameKo": "순대",
+    "nameEn": "Korean blood sausage",
+    "aliases": [
+      "순대",
+      "Korean blood sausage"
+    ],
+    "cuisine": "korean",
+    "category": "street-food",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_027",
+    "nameKo": "튀김",
+    "nameEn": "Fried assorted fritters",
+    "aliases": [
+      "튀김",
+      "Fried assorted fritters"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_028",
+    "nameKo": "어묵",
+    "nameEn": "Fish cake skewers",
+    "aliases": [
+      "어묵",
+      "Fish cake skewers"
+    ],
+    "cuisine": "korean",
+    "category": "street-food",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_029",
+    "nameKo": "호떡",
+    "nameEn": "Sweet filled pancake",
+    "aliases": [
+      "호떡",
+      "Sweet filled pancake"
+    ],
+    "cuisine": "korean",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_030",
+    "nameKo": "붕어빵",
+    "nameEn": "Fish-shaped pastry",
+    "aliases": [
+      "붕어빵",
+      "Fish-shaped pastry"
+    ],
+    "cuisine": "korean",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_031",
+    "nameKo": "불고기",
+    "nameEn": "Marinated beef bulgogi",
+    "aliases": [
+      "불고기",
+      "Marinated beef bulgogi"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_032",
+    "nameKo": "제육볶음",
+    "nameEn": "Spicy stir-fried pork",
+    "aliases": [
+      "제육볶음",
+      "Spicy stir-fried pork"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_033",
+    "nameKo": "삼겹살",
+    "nameEn": "Grilled pork belly",
+    "aliases": [
+      "삼겹살",
+      "Grilled pork belly"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_034",
+    "nameKo": "갈비찜",
+    "nameEn": "Braised short ribs",
+    "aliases": [
+      "갈비찜",
+      "Braised short ribs"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_035",
+    "nameKo": "닭갈비",
+    "nameEn": "Spicy stir-fried chicken",
+    "aliases": [
+      "닭갈비",
+      "Spicy stir-fried chicken"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_036",
+    "nameKo": "오징어볶음",
+    "nameEn": "Spicy stir-fried squid",
+    "aliases": [
+      "오징어볶음",
+      "Spicy stir-fried squid"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_037",
+    "nameKo": "닭강정",
+    "nameEn": "Sweet crispy chicken bites",
+    "aliases": [
+      "닭강정",
+      "Sweet crispy chicken bites"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_038",
+    "nameKo": "후라이드치킨",
+    "nameEn": "Fried chicken",
+    "aliases": [
+      "프라이드치킨",
+      "후라이치킨"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_039",
+    "nameKo": "양념치킨",
+    "nameEn": "Sweet spicy fried chicken",
+    "aliases": [
+      "양념치킨",
+      "Sweet spicy fried chicken"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_040",
+    "nameKo": "간장치킨",
+    "nameEn": "Soy garlic chicken",
+    "aliases": [
+      "마늘간장치킨"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_041",
+    "nameKo": "허니치킨",
+    "nameEn": "Honey chicken",
+    "aliases": [
+      "허니버터치킨"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_042",
+    "nameKo": "순살치킨",
+    "nameEn": "Boneless fried chicken",
+    "aliases": [
+      "순살치킨",
+      "Boneless fried chicken"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_043",
+    "nameKo": "마라치킨",
+    "nameEn": "Mala chicken",
+    "aliases": [
+      "마라치킨",
+      "Mala chicken"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_044",
+    "nameKo": "감자탕",
+    "nameEn": "Pork bone potato stew",
+    "aliases": [
+      "감자탕",
+      "Pork bone potato stew"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_045",
+    "nameKo": "콩나물국밥",
+    "nameEn": "Bean sprout soup with rice",
+    "aliases": [
+      "콩나물국밥",
+      "Bean sprout soup with rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_046",
+    "nameKo": "설렁탕",
+    "nameEn": "Ox bone soup",
+    "aliases": [
+      "설렁탕",
+      "Ox bone soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_047",
+    "nameKo": "떡국",
+    "nameEn": "Rice cake soup",
+    "aliases": [
+      "떡국",
+      "Rice cake soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_048",
+    "nameKo": "만둣국",
+    "nameEn": "Dumpling soup",
+    "aliases": [
+      "만둣국",
+      "Dumpling soup"
+    ],
+    "cuisine": "korean",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_049",
+    "nameKo": "수제비",
+    "nameEn": "Hand-pulled dough soup",
+    "aliases": [
+      "수제비",
+      "Hand-pulled dough soup"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_050",
+    "nameKo": "비빔냉면",
+    "nameEn": "Spicy mixed cold noodles",
+    "aliases": [
+      "비빔냉면",
+      "Spicy mixed cold noodles"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_051",
+    "nameKo": "쌀국수",
+    "nameEn": "Rice noodle soup",
+    "aliases": [
+      "쌀국수",
+      "Rice noodle soup"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_052",
+    "nameKo": "김치전",
+    "nameEn": "Kimchi pancake",
+    "aliases": [
+      "김치전",
+      "Kimchi pancake"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_053",
+    "nameKo": "해물파전",
+    "nameEn": "Seafood scallion pancake",
+    "aliases": [
+      "해물파전",
+      "Seafood scallion pancake"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_054",
+    "nameKo": "돈가스",
+    "nameEn": "Pork cutlet",
+    "aliases": [
+      "돈까스"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_055",
+    "nameKo": "치즈돈가스",
+    "nameEn": "Cheese pork cutlet",
+    "aliases": [
+      "치즈돈가스",
+      "Cheese pork cutlet"
+    ],
+    "cuisine": "korean",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_056",
+    "nameKo": "보쌈",
+    "nameEn": "Boiled pork wraps",
+    "aliases": [
+      "보쌈",
+      "Boiled pork wraps"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_057",
+    "nameKo": "족발",
+    "nameEn": "Braised pig's feet",
+    "aliases": [
+      "족발",
+      "Braised pig's feet"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_058",
+    "nameKo": "떡갈비",
+    "nameEn": "Grilled short rib patty",
+    "aliases": [
+      "떡갈비",
+      "Grilled short rib patty"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_059",
+    "nameKo": "갈비",
+    "nameEn": "Grilled ribs",
+    "aliases": [
+      "갈비",
+      "Grilled ribs"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_060",
+    "nameKo": "잡채",
+    "nameEn": "Japchae",
+    "aliases": [
+      "잡채",
+      "Japchae"
+    ],
+    "cuisine": "korean",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_061",
+    "nameKo": "회덮밥",
+    "nameEn": "Sashimi rice bowl",
+    "aliases": [
+      "회덮밥",
+      "Sashimi rice bowl"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_062",
+    "nameKo": "전복죽",
+    "nameEn": "Abalone porridge",
+    "aliases": [
+      "전복죽",
+      "Abalone porridge"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_063",
+    "nameKo": "닭죽",
+    "nameEn": "Chicken porridge",
+    "aliases": [
+      "닭죽",
+      "Chicken porridge"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_064",
+    "nameKo": "계란빵",
+    "nameEn": "Egg bread",
+    "aliases": [
+      "계란빵",
+      "Egg bread"
+    ],
+    "cuisine": "korean",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_065",
+    "nameKo": "길거리토스트",
+    "nameEn": "Korean street toast",
+    "aliases": [
+      "길거리토스트",
+      "Korean street toast"
+    ],
+    "cuisine": "korean",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_066",
+    "nameKo": "배추김치",
+    "nameEn": "Napa cabbage kimchi",
+    "aliases": [
+      "김치",
+      "포기김치"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_067",
+    "nameKo": "깍두기",
+    "nameEn": "Cubed radish kimchi",
+    "aliases": [
+      "깍두기",
+      "Cubed radish kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_068",
+    "nameKo": "열무김치",
+    "nameEn": "Young radish kimchi",
+    "aliases": [
+      "열무김치",
+      "Young radish kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_069",
+    "nameKo": "백김치",
+    "nameEn": "White kimchi",
+    "aliases": [
+      "백김치",
+      "White kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_070",
+    "nameKo": "총각김치",
+    "nameEn": "Ponytail radish kimchi",
+    "aliases": [
+      "총각김치",
+      "Ponytail radish kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_071",
+    "nameKo": "파김치",
+    "nameEn": "Green onion kimchi",
+    "aliases": [
+      "파김치",
+      "Green onion kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_072",
+    "nameKo": "시금치나물",
+    "nameEn": "Seasoned spinach",
+    "aliases": [
+      "시금치나물",
+      "Seasoned spinach"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_073",
+    "nameKo": "콩나물무침",
+    "nameEn": "Seasoned bean sprouts",
+    "aliases": [
+      "콩나물무침",
+      "Seasoned bean sprouts"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_074",
+    "nameKo": "멸치볶음",
+    "nameEn": "Stir-fried anchovies",
+    "aliases": [
+      "멸치볶음",
+      "Stir-fried anchovies"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_075",
+    "nameKo": "장조림",
+    "nameEn": "Braised beef in soy sauce",
+    "aliases": [
+      "장조림",
+      "Braised beef in soy sauce"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_076",
+    "nameKo": "계란말이",
+    "nameEn": "Rolled omelet",
+    "aliases": [
+      "계란말이",
+      "Rolled omelet"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_077",
+    "nameKo": "고등어구이",
+    "nameEn": "Grilled mackerel",
+    "aliases": [
+      "고등어구이",
+      "Grilled mackerel"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_078",
+    "nameKo": "삼치구이",
+    "nameEn": "Grilled Spanish mackerel",
+    "aliases": [
+      "삼치구이",
+      "Grilled Spanish mackerel"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_079",
+    "nameKo": "고등어조림",
+    "nameEn": "Braised mackerel",
+    "aliases": [
+      "고등어조림",
+      "Braised mackerel"
+    ],
+    "cuisine": "korean",
+    "category": "meat",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "korean_080",
+    "nameKo": "오징어볶음덮밥",
+    "nameEn": "Spicy squid rice bowl",
+    "aliases": [
+      "오징어볶음덮밥",
+      "Spicy squid rice bowl"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_081",
+    "nameKo": "제육덮밥",
+    "nameEn": "Spicy pork rice bowl",
+    "aliases": [
+      "제육덮밥",
+      "Spicy pork rice bowl"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "korean_082",
+    "nameKo": "불고기덮밥",
+    "nameEn": "Bulgogi rice bowl",
+    "aliases": [
+      "불고기덮밥",
+      "Bulgogi rice bowl"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_083",
+    "nameKo": "순대국밥",
+    "nameEn": "Sundae soup with rice",
+    "aliases": [
+      "순대국밥",
+      "Sundae soup with rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_084",
+    "nameKo": "돼지국밥",
+    "nameEn": "Pork soup with rice",
+    "aliases": [
+      "돼지국밥",
+      "Pork soup with rice"
+    ],
+    "cuisine": "korean",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "korean_085",
+    "nameKo": "김치볶음",
+    "nameEn": "Stir-fried kimchi",
+    "aliases": [
+      "김치볶음",
+      "Stir-fried kimchi"
+    ],
+    "cuisine": "korean",
+    "category": "side-dish",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_001",
+    "nameKo": "짜장면",
+    "nameEn": "Black bean noodles",
+    "aliases": [
+      "짜장면",
+      "Black bean noodles"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_002",
+    "nameKo": "짬뽕",
+    "nameEn": "Spicy seafood noodle soup",
+    "aliases": [
+      "짬뽕",
+      "Spicy seafood noodle soup"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_003",
+    "nameKo": "중식 볶음밥",
+    "nameEn": "Chinese fried rice",
+    "aliases": [
+      "중식 볶음밥",
+      "Chinese fried rice"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_004",
+    "nameKo": "마파두부덮밥",
+    "nameEn": "Mapo tofu rice bowl",
+    "aliases": [
+      "마파두부덮밥",
+      "Mapo tofu rice bowl"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_005",
+    "nameKo": "탕수육",
+    "nameEn": "Sweet and sour pork",
+    "aliases": [
+      "탕수육",
+      "Sweet and sour pork"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_006",
+    "nameKo": "깐풍기",
+    "nameEn": "Spicy garlic fried chicken",
+    "aliases": [
+      "깐풍기",
+      "Spicy garlic fried chicken"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_007",
+    "nameKo": "유린기",
+    "nameEn": "Crispy chicken with soy dressing",
+    "aliases": [
+      "유린기",
+      "Crispy chicken with soy dressing"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_008",
+    "nameKo": "라조기",
+    "nameEn": "Spicy fried chicken pieces",
+    "aliases": [
+      "라조기",
+      "Spicy fried chicken pieces"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_009",
+    "nameKo": "군만두",
+    "nameEn": "Pan-fried dumplings",
+    "aliases": [
+      "군만두",
+      "Pan-fried dumplings"
+    ],
+    "cuisine": "chinese",
+    "category": "dumplings",
+    "subcategory": "튀김류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_010",
+    "nameKo": "물만두",
+    "nameEn": "Boiled dumplings",
+    "aliases": [
+      "물만두",
+      "Boiled dumplings"
+    ],
+    "cuisine": "chinese",
+    "category": "dumplings",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_011",
+    "nameKo": "샤오롱바오",
+    "nameEn": "Soup dumplings",
+    "aliases": [
+      "샤오롱바오",
+      "Soup dumplings"
+    ],
+    "cuisine": "chinese",
+    "category": "dumplings",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_012",
+    "nameKo": "마라탕",
+    "nameEn": "Mala soup",
+    "aliases": [
+      "마라탕",
+      "Mala soup"
+    ],
+    "cuisine": "chinese",
+    "category": "soup",
+    "subcategory": "국/찌개",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_013",
+    "nameKo": "마라샹궈",
+    "nameEn": "Stir-fried mala hot pot",
+    "aliases": [
+      "마라샹궈",
+      "Stir-fried mala hot pot"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_014",
+    "nameKo": "탄탄면",
+    "nameEn": "Dan dan noodles",
+    "aliases": [
+      "탄탄면",
+      "Dan dan noodles"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_015",
+    "nameKo": "우육면",
+    "nameEn": "Beef noodle soup",
+    "aliases": [
+      "우육면",
+      "Beef noodle soup"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_016",
+    "nameKo": "팔보채",
+    "nameEn": "Eight treasure stir-fry",
+    "aliases": [
+      "팔보채",
+      "Eight treasure stir-fry"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_017",
+    "nameKo": "고추잡채",
+    "nameEn": "Pepper pork stir-fry",
+    "aliases": [
+      "고추잡채",
+      "Pepper pork stir-fry"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_018",
+    "nameKo": "양장피",
+    "nameEn": "Mustard jellyfish platter",
+    "aliases": [
+      "양장피",
+      "Mustard jellyfish platter"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_019",
+    "nameKo": "볶음우동",
+    "nameEn": "Stir-fried udon",
+    "aliases": [
+      "볶음우동",
+      "Stir-fried udon"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_020",
+    "nameKo": "유산슬",
+    "nameEn": "Seafood and vegetable stir-fry",
+    "aliases": [
+      "유산슬",
+      "Seafood and vegetable stir-fry"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_021",
+    "nameKo": "꽃빵",
+    "nameEn": "Steamed flower buns",
+    "aliases": [
+      "꽃빵",
+      "Steamed flower buns"
+    ],
+    "cuisine": "chinese",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_022",
+    "nameKo": "꿔바로우",
+    "nameEn": "Crispy sweet pork",
+    "aliases": [
+      "꿔바로우",
+      "Crispy sweet pork"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_023",
+    "nameKo": "마파두부",
+    "nameEn": "Mapo tofu",
+    "aliases": [
+      "마파두부",
+      "Mapo tofu"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_024",
+    "nameKo": "볶음채소",
+    "nameEn": "Stir-fried vegetables",
+    "aliases": [
+      "볶음채소",
+      "Stir-fried vegetables"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "chinese_025",
+    "nameKo": "차오판",
+    "nameEn": "Egg fried rice",
+    "aliases": [
+      "차오판",
+      "Egg fried rice"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_026",
+    "nameKo": "완탕면",
+    "nameEn": "Wonton noodle soup",
+    "aliases": [
+      "완탕면",
+      "Wonton noodle soup"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_027",
+    "nameKo": "가지튀김",
+    "nameEn": "Fried eggplant",
+    "aliases": [
+      "가지튀김",
+      "Fried eggplant"
+    ],
+    "cuisine": "chinese",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "chinese_028",
+    "nameKo": "중국식 계란볶음밥",
+    "nameEn": "Chinese egg fried rice",
+    "aliases": [
+      "중국식 계란볶음밥",
+      "Chinese egg fried rice"
+    ],
+    "cuisine": "chinese",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "chinese_029",
+    "nameKo": "사천식 볶음면",
+    "nameEn": "Sichuan stir-fried noodles",
+    "aliases": [
+      "사천식 볶음면",
+      "Sichuan stir-fried noodles"
+    ],
+    "cuisine": "chinese",
+    "category": "noodles",
+    "subcategory": "면류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_001",
+    "nameKo": "식빵",
+    "nameEn": "White sandwich bread",
+    "aliases": [
+      "식빵",
+      "White sandwich bread"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_002",
+    "nameKo": "통밀식빵",
+    "nameEn": "Whole wheat bread",
+    "aliases": [
+      "통밀식빵",
+      "Whole wheat bread"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_003",
+    "nameKo": "베이글",
+    "nameEn": "Plain bagel",
+    "aliases": [
+      "베이글",
+      "Plain bagel"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_004",
+    "nameKo": "크루아상",
+    "nameEn": "Croissant",
+    "aliases": [
+      "크루아상",
+      "Croissant"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_005",
+    "nameKo": "바게트",
+    "nameEn": "Baguette",
+    "aliases": [
+      "바게트",
+      "Baguette"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_006",
+    "nameKo": "사워도우빵",
+    "nameEn": "Sourdough bread",
+    "aliases": [
+      "사워도우빵",
+      "Sourdough bread"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_007",
+    "nameKo": "토마토 파스타",
+    "nameEn": "Tomato pasta",
+    "aliases": [
+      "토마토 파스타",
+      "Tomato pasta"
+    ],
+    "cuisine": "western",
+    "category": "pasta",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_008",
+    "nameKo": "크림파스타",
+    "nameEn": "Cream pasta",
+    "aliases": [
+      "크림파스타",
+      "Cream pasta"
+    ],
+    "cuisine": "western",
+    "category": "pasta",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_009",
+    "nameKo": "오일 파스타",
+    "nameEn": "Aglio e olio pasta",
+    "aliases": [
+      "오일 파스타",
+      "Aglio e olio pasta"
+    ],
+    "cuisine": "western",
+    "category": "pasta",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_010",
+    "nameKo": "라자냐",
+    "nameEn": "Lasagna",
+    "aliases": [
+      "라자냐",
+      "Lasagna"
+    ],
+    "cuisine": "western",
+    "category": "pasta",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_011",
+    "nameKo": "맥앤치즈",
+    "nameEn": "Mac and cheese",
+    "aliases": [
+      "맥앤치즈",
+      "Mac and cheese"
+    ],
+    "cuisine": "western",
+    "category": "pasta",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_012",
+    "nameKo": "치즈피자",
+    "nameEn": "Cheese pizza",
+    "aliases": [
+      "치즈피자",
+      "Cheese pizza"
+    ],
+    "cuisine": "western",
+    "category": "pizza",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_013",
+    "nameKo": "페퍼로니피자",
+    "nameEn": "Pepperoni pizza",
+    "aliases": [
+      "페퍼로니피자",
+      "Pepperoni pizza"
+    ],
+    "cuisine": "western",
+    "category": "pizza",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_014",
+    "nameKo": "고구마피자",
+    "nameEn": "Sweet potato pizza",
+    "aliases": [
+      "고구마피자",
+      "Sweet potato pizza"
+    ],
+    "cuisine": "western",
+    "category": "pizza",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_015",
+    "nameKo": "마르게리타피자",
+    "nameEn": "Margherita pizza",
+    "aliases": [
+      "마르게리타피자",
+      "Margherita pizza"
+    ],
+    "cuisine": "western",
+    "category": "pizza",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_016",
+    "nameKo": "치즈버거",
+    "nameEn": "Cheeseburger",
+    "aliases": [
+      "치즈버거",
+      "Cheeseburger"
+    ],
+    "cuisine": "western",
+    "category": "burger",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_017",
+    "nameKo": "치킨버거",
+    "nameEn": "Chicken burger",
+    "aliases": [
+      "치킨버거",
+      "Chicken burger"
+    ],
+    "cuisine": "western",
+    "category": "burger",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_018",
+    "nameKo": "베이컨버거",
+    "nameEn": "Bacon burger",
+    "aliases": [
+      "베이컨버거",
+      "Bacon burger"
+    ],
+    "cuisine": "western",
+    "category": "burger",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_019",
+    "nameKo": "더블버거",
+    "nameEn": "Double cheeseburger",
+    "aliases": [
+      "더블버거",
+      "Double cheeseburger"
+    ],
+    "cuisine": "western",
+    "category": "burger",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_020",
+    "nameKo": "시저샐러드",
+    "nameEn": "Caesar salad",
+    "aliases": [
+      "시저샐러드",
+      "Caesar salad"
+    ],
+    "cuisine": "western",
+    "category": "salad",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_021",
+    "nameKo": "콥샐러드",
+    "nameEn": "Cobb salad",
+    "aliases": [
+      "콥샐러드",
+      "Cobb salad"
+    ],
+    "cuisine": "western",
+    "category": "salad",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_022",
+    "nameKo": "닭가슴살샐러드",
+    "nameEn": "Chicken breast salad",
+    "aliases": [
+      "닭가슴살샐러드",
+      "Chicken breast salad"
+    ],
+    "cuisine": "western",
+    "category": "salad",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_023",
+    "nameKo": "감자샐러드",
+    "nameEn": "Potato salad",
+    "aliases": [
+      "감자샐러드",
+      "Potato salad"
+    ],
+    "cuisine": "western",
+    "category": "salad",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_024",
+    "nameKo": "팬케이크",
+    "nameEn": "Pancakes",
+    "aliases": [
+      "팬케이크",
+      "Pancakes"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_025",
+    "nameKo": "와플",
+    "nameEn": "Waffles",
+    "aliases": [
+      "와플",
+      "Waffles"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_026",
+    "nameKo": "케이크",
+    "nameEn": "Layer cake",
+    "aliases": [
+      "케이크",
+      "Layer cake"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_027",
+    "nameKo": "쿠키",
+    "nameEn": "Cookies",
+    "aliases": [
+      "쿠키",
+      "Cookies"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_028",
+    "nameKo": "브라우니",
+    "nameEn": "Brownie",
+    "aliases": [
+      "브라우니",
+      "Brownie"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_029",
+    "nameKo": "도넛",
+    "nameEn": "Glazed doughnut",
+    "aliases": [
+      "도넛",
+      "Glazed doughnut"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_030",
+    "nameKo": "아이스크림",
+    "nameEn": "Vanilla ice cream",
+    "aliases": [
+      "아이스크림",
+      "Vanilla ice cream"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_031",
+    "nameKo": "그라놀라",
+    "nameEn": "Granola",
+    "aliases": [
+      "그라놀라",
+      "Granola"
+    ],
+    "cuisine": "western",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_032",
+    "nameKo": "오트밀",
+    "nameEn": "Oatmeal",
+    "aliases": [
+      "오트밀",
+      "Oatmeal"
+    ],
+    "cuisine": "western",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "western_033",
+    "nameKo": "프렌치토스트",
+    "nameEn": "French toast",
+    "aliases": [
+      "프렌치토스트",
+      "French toast"
+    ],
+    "cuisine": "western",
+    "category": "bread",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_034",
+    "nameKo": "감자튀김",
+    "nameEn": "French fries",
+    "aliases": [
+      "감자튀김",
+      "French fries"
+    ],
+    "cuisine": "western",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "western_035",
+    "nameKo": "치킨텐더",
+    "nameEn": "Chicken tenders",
+    "aliases": [
+      "치킨텐더",
+      "Chicken tenders"
+    ],
+    "cuisine": "western",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "western_036",
+    "nameKo": "머핀",
+    "nameEn": "Blueberry muffin",
+    "aliases": [
+      "머핀",
+      "Blueberry muffin"
+    ],
+    "cuisine": "western",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_001",
+    "nameKo": "초콜릿",
+    "nameEn": "Milk chocolate",
+    "aliases": [
+      "초콜릿",
+      "Milk chocolate"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_002",
+    "nameKo": "감자칩",
+    "nameEn": "Potato chips",
+    "aliases": [
+      "감자칩",
+      "Potato chips"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "튀김류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_003",
+    "nameKo": "과자",
+    "nameEn": "Sweet crackers",
+    "aliases": [
+      "과자",
+      "Sweet crackers"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_004",
+    "nameKo": "시리얼",
+    "nameEn": "Sweetened breakfast cereal",
+    "aliases": [
+      "시리얼",
+      "Sweetened breakfast cereal"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_005",
+    "nameKo": "단백질바",
+    "nameEn": "Protein bar",
+    "aliases": [
+      "단백질바",
+      "Protein bar"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_006",
+    "nameKo": "컵라면",
+    "nameEn": "Cup ramen",
+    "aliases": [
+      "컵라면",
+      "Cup ramen"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "면류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_007",
+    "nameKo": "편의점 도시락",
+    "nameEn": "Convenience store lunch box",
+    "aliases": [
+      "편의점 도시락",
+      "Convenience store lunch box"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_008",
+    "nameKo": "참치마요삼각김밥",
+    "nameEn": "Tuna mayo triangle kimbap",
+    "aliases": [
+      "삼각김밥",
+      "tuna mayo rice ball"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_009",
+    "nameKo": "전주비빔삼각김밥",
+    "nameEn": "Jeonju bibim triangle kimbap",
+    "aliases": [
+      "전주비빔"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_010",
+    "nameKo": "불고기삼각김밥",
+    "nameEn": "Bulgogi triangle kimbap",
+    "aliases": [
+      "불고기주먹밥"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_011",
+    "nameKo": "김치볶음밥삼각김밥",
+    "nameEn": "Kimchi fried rice triangle kimbap",
+    "aliases": [
+      "김치볶음밥삼각김밥",
+      "Kimchi fried rice triangle kimbap"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_012",
+    "nameKo": "햄치즈샌드위치",
+    "nameEn": "Ham and cheese sandwich",
+    "aliases": [
+      "편의점 샌드위치"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_013",
+    "nameKo": "에그샌드위치",
+    "nameEn": "Egg sandwich",
+    "aliases": [
+      "계란샌드위치"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_014",
+    "nameKo": "치킨샌드위치",
+    "nameEn": "Chicken sandwich",
+    "aliases": [
+      "치킨샌드위치",
+      "Chicken sandwich"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_015",
+    "nameKo": "불고기버거",
+    "nameEn": "Bulgogi burger",
+    "aliases": [
+      "편의점 버거"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_016",
+    "nameKo": "치즈버거",
+    "nameEn": "Convenience cheeseburger",
+    "aliases": [
+      "편의점 치즈버거"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_017",
+    "nameKo": "핫바",
+    "nameEn": "Fish sausage bar",
+    "aliases": [
+      "소시지바",
+      "어묵바"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_018",
+    "nameKo": "치킨꼬치",
+    "nameEn": "Chicken skewer",
+    "aliases": [
+      "닭꼬치"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_019",
+    "nameKo": "핫도그",
+    "nameEn": "Convenience hot dog",
+    "aliases": [
+      "편의점 핫도그"
+    ],
+    "cuisine": "snack",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_020",
+    "nameKo": "컵밥",
+    "nameEn": "Cup rice meal",
+    "aliases": [
+      "편의점 컵밥"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_021",
+    "nameKo": "제육컵밥",
+    "nameEn": "Spicy pork cup rice",
+    "aliases": [
+      "제육덮밥 컵밥"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_022",
+    "nameKo": "김치볶음밥컵밥",
+    "nameEn": "Kimchi fried rice cup meal",
+    "aliases": [
+      "김치볶음밥컵밥",
+      "Kimchi fried rice cup meal"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_023",
+    "nameKo": "즉석죽",
+    "nameEn": "Instant porridge",
+    "aliases": [
+      "전복죽",
+      "야채죽"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_024",
+    "nameKo": "편의점김밥",
+    "nameEn": "Convenience kimbap",
+    "aliases": [
+      "줄김밥"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_025",
+    "nameKo": "유부초밥",
+    "nameEn": "Inari sushi pack",
+    "aliases": [
+      "편의점 유부초밥"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "밥류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_026",
+    "nameKo": "편의점샐러드",
+    "nameEn": "Convenience salad",
+    "aliases": [
+      "닭가슴살 샐러드"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_027",
+    "nameKo": "훈제란",
+    "nameEn": "Smoked eggs",
+    "aliases": [
+      "구운계란"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_028",
+    "nameKo": "스트링치즈",
+    "nameEn": "String cheese",
+    "aliases": [
+      "치즈스틱"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_029",
+    "nameKo": "요구르트",
+    "nameEn": "Sweet probiotic yogurt drink",
+    "aliases": [
+      "야쿠르트"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_030",
+    "nameKo": "푸딩",
+    "nameEn": "Convenience pudding",
+    "aliases": [
+      "커스터드푸딩"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_031",
+    "nameKo": "롤케이크",
+    "nameEn": "Convenience roll cake",
+    "aliases": [
+      "편의점 롤케이크"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_032",
+    "nameKo": "마카롱",
+    "nameEn": "Convenience macarons",
+    "aliases": [
+      "편의점 마카롱"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_033",
+    "nameKo": "에너지바",
+    "nameEn": "Energy bar",
+    "aliases": [
+      "에너지바",
+      "Energy bar"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_034",
+    "nameKo": "프레첼",
+    "nameEn": "Pretzels",
+    "aliases": [
+      "프레첼",
+      "Pretzels"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_035",
+    "nameKo": "크래커",
+    "nameEn": "Crackers",
+    "aliases": [
+      "크래커",
+      "Crackers"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_036",
+    "nameKo": "찹쌀떡",
+    "nameEn": "Glutinous rice cake",
+    "aliases": [
+      "찹쌀떡",
+      "Glutinous rice cake"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_037",
+    "nameKo": "인절미",
+    "nameEn": "Coated rice cake",
+    "aliases": [
+      "인절미",
+      "Coated rice cake"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_038",
+    "nameKo": "약과",
+    "nameEn": "Honey cookie",
+    "aliases": [
+      "약과",
+      "Honey cookie"
+    ],
+    "cuisine": "snack",
+    "category": "dessert",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_039",
+    "nameKo": "고구마칩",
+    "nameEn": "Sweet potato chips",
+    "aliases": [
+      "고구마칩",
+      "Sweet potato chips"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_040",
+    "nameKo": "쌀과자",
+    "nameEn": "Rice crackers",
+    "aliases": [
+      "쌀과자",
+      "Rice crackers"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "빵류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_041",
+    "nameKo": "요거트볼",
+    "nameEn": "Sweetened yogurt cup",
+    "aliases": [
+      "요거트볼",
+      "Sweetened yogurt cup"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_042",
+    "nameKo": "구운아몬드",
+    "nameEn": "Roasted almonds",
+    "aliases": [
+      "구운아몬드",
+      "Roasted almonds"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_043",
+    "nameKo": "삶은계란",
+    "nameEn": "Boiled eggs",
+    "aliases": [
+      "삶은계란",
+      "Boiled eggs"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_044",
+    "nameKo": "고구마",
+    "nameEn": "Roasted sweet potato",
+    "aliases": [
+      "고구마",
+      "Roasted sweet potato"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_045",
+    "nameKo": "바나나",
+    "nameEn": "Banana",
+    "aliases": [
+      "바나나",
+      "Banana"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_046",
+    "nameKo": "사과",
+    "nameEn": "Apple",
+    "aliases": [
+      "사과",
+      "Apple"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_047",
+    "nameKo": "배",
+    "nameEn": "Pear",
+    "aliases": [
+      "신고배"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_048",
+    "nameKo": "귤",
+    "nameEn": "Mandarin orange",
+    "aliases": [
+      "감귤"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_049",
+    "nameKo": "오렌지",
+    "nameEn": "Orange",
+    "aliases": [
+      "오렌지",
+      "Orange"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_050",
+    "nameKo": "포도",
+    "nameEn": "Grapes",
+    "aliases": [
+      "포도",
+      "Grapes"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_051",
+    "nameKo": "딸기",
+    "nameEn": "Strawberries",
+    "aliases": [
+      "딸기",
+      "Strawberries"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_052",
+    "nameKo": "블루베리",
+    "nameEn": "Blueberries",
+    "aliases": [
+      "블루베리",
+      "Blueberries"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_053",
+    "nameKo": "수박",
+    "nameEn": "Watermelon",
+    "aliases": [
+      "수박",
+      "Watermelon"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_054",
+    "nameKo": "참외",
+    "nameEn": "Korean melon",
+    "aliases": [
+      "참외",
+      "Korean melon"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_055",
+    "nameKo": "복숭아",
+    "nameEn": "Peach",
+    "aliases": [
+      "복숭아",
+      "Peach"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_056",
+    "nameKo": "자두",
+    "nameEn": "Plum",
+    "aliases": [
+      "자두",
+      "Plum"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_057",
+    "nameKo": "키위",
+    "nameEn": "Kiwifruit",
+    "aliases": [
+      "골드키위"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_058",
+    "nameKo": "파인애플",
+    "nameEn": "Pineapple",
+    "aliases": [
+      "파인애플",
+      "Pineapple"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_059",
+    "nameKo": "망고",
+    "nameEn": "Mango",
+    "aliases": [
+      "망고",
+      "Mango"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_060",
+    "nameKo": "체리",
+    "nameEn": "Cherries",
+    "aliases": [
+      "체리",
+      "Cherries"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_061",
+    "nameKo": "감",
+    "nameEn": "Persimmon",
+    "aliases": [
+      "감",
+      "Persimmon"
+    ],
+    "cuisine": "snack",
+    "category": "fruit",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_062",
+    "nameKo": "플레인요거트",
+    "nameEn": "Plain yogurt",
+    "aliases": [
+      "플레인요거트",
+      "Plain yogurt"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_063",
+    "nameKo": "견과믹스",
+    "nameEn": "Mixed nuts",
+    "aliases": [
+      "견과믹스",
+      "Mixed nuts"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "고기류",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "snack_064",
+    "nameKo": "찐감자",
+    "nameEn": "Boiled potatoes",
+    "aliases": [
+      "찐감자",
+      "Boiled potatoes"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "snack_065",
+    "nameKo": "콘샐러드",
+    "nameEn": "Corn salad cup",
+    "aliases": [
+      "콘샐러드",
+      "Corn salad cup"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_066",
+    "nameKo": "핫도그",
+    "nameEn": "Corn dog",
+    "aliases": [
+      "핫도그",
+      "Corn dog"
+    ],
+    "cuisine": "snack",
+    "category": "fried",
+    "subcategory": "튀김류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_067",
+    "nameKo": "군고구마",
+    "nameEn": "Baked sweet potato",
+    "aliases": [
+      "군고구마",
+      "Baked sweet potato"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "밥류",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_068",
+    "nameKo": "샌드위치",
+    "nameEn": "Convenience sandwich",
+    "aliases": [
+      "샌드위치",
+      "Convenience sandwich"
+    ],
+    "cuisine": "snack",
+    "category": "meal",
+    "subcategory": "빵류",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_069",
+    "nameKo": "고구마바",
+    "nameEn": "Sweet potato bar",
+    "aliases": [
+      "고구마바",
+      "Sweet potato bar"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "snack_070",
+    "nameKo": "시리얼바",
+    "nameEn": "Cereal bar",
+    "aliases": [
+      "시리얼바",
+      "Cereal bar"
+    ],
+    "cuisine": "snack",
+    "category": "snack",
+    "subcategory": "디저트",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_001",
+    "nameKo": "콜라",
+    "nameEn": "Cola",
+    "aliases": [
+      "펩시",
+      "pepsi",
+      "코카콜라",
+      "coke",
+      "coca cola"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_002",
+    "nameKo": "사이다",
+    "nameEn": "Lemon-lime soda",
+    "aliases": [
+      "칠성사이다",
+      "chilsung cider",
+      "스프라이트",
+      "sprite",
+      "킨사이다"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_003",
+    "nameKo": "오렌지주스",
+    "nameEn": "Orange juice",
+    "aliases": [
+      "오렌지주스",
+      "Orange juice"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_004",
+    "nameKo": "포도주스",
+    "nameEn": "Grape juice",
+    "aliases": [
+      "포도주스",
+      "Grape juice"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_005",
+    "nameKo": "라떼",
+    "nameEn": "Cafe latte",
+    "aliases": [
+      "라떼",
+      "Cafe latte"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_006",
+    "nameKo": "스무디",
+    "nameEn": "Fruit smoothie",
+    "aliases": [
+      "스무디",
+      "Fruit smoothie"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_007",
+    "nameKo": "아메리카노",
+    "nameEn": "Americano",
+    "aliases": [
+      "아메리카노",
+      "Americano"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_008",
+    "nameKo": "무가당 차",
+    "nameEn": "Unsweetened tea",
+    "aliases": [
+      "무가당 차",
+      "Unsweetened tea"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_009",
+    "nameKo": "생수",
+    "nameEn": "Water",
+    "aliases": [
+      "생수",
+      "Water"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_010",
+    "nameKo": "두유",
+    "nameEn": "Soy milk",
+    "aliases": [
+      "두유",
+      "Soy milk"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_011",
+    "nameKo": "초코우유",
+    "nameEn": "Chocolate milk",
+    "aliases": [
+      "초코우유",
+      "Chocolate milk"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_012",
+    "nameKo": "버블티",
+    "nameEn": "Bubble tea",
+    "aliases": [
+      "버블티",
+      "Bubble tea"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_013",
+    "nameKo": "에이드",
+    "nameEn": "Fruit ade",
+    "aliases": [
+      "에이드",
+      "Fruit ade"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_014",
+    "nameKo": "이온음료",
+    "nameEn": "Sports drink",
+    "aliases": [
+      "포카리스웨트",
+      "pocari sweat",
+      "게토레이",
+      "gatorade",
+      "파워에이드",
+      "powerade"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_015",
+    "nameKo": "단백질쉐이크",
+    "nameEn": "Protein shake",
+    "aliases": [
+      "단백질쉐이크",
+      "Protein shake"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_016",
+    "nameKo": "녹즙",
+    "nameEn": "Vegetable juice",
+    "aliases": [
+      "녹즙",
+      "Vegetable juice"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_017",
+    "nameKo": "토마토주스",
+    "nameEn": "Tomato juice",
+    "aliases": [
+      "토마토주스",
+      "Tomato juice"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_018",
+    "nameKo": "아몬드밀크",
+    "nameEn": "Unsweetened almond milk",
+    "aliases": [
+      "아몬드밀크",
+      "Unsweetened almond milk"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_019",
+    "nameKo": "카페모카",
+    "nameEn": "Cafe mocha",
+    "aliases": [
+      "카페모카",
+      "Cafe mocha"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_020",
+    "nameKo": "요거트스무디",
+    "nameEn": "Yogurt smoothie",
+    "aliases": [
+      "요거트스무디",
+      "Yogurt smoothie"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_021",
+    "nameKo": "레몬티",
+    "nameEn": "Sweet lemon tea",
+    "aliases": [
+      "레몬티",
+      "Sweet lemon tea"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_022",
+    "nameKo": "밀크티",
+    "nameEn": "Milk tea",
+    "aliases": [
+      "밀크티",
+      "Milk tea"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_023",
+    "nameKo": "제로콜라",
+    "nameEn": "Zero sugar cola",
+    "aliases": [
+      "코카콜라 제로",
+      "coke zero",
+      "펩시 제로",
+      "pepsi zero"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "low"
+  },
+  {
+    "id": "beverage_024",
+    "nameKo": "식혜",
+    "nameEn": "Sweet rice drink",
+    "aliases": [
+      "식혜",
+      "Sweet rice drink"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_025",
+    "nameKo": "미숫가루",
+    "nameEn": "Mixed grain shake",
+    "aliases": [
+      "미숫가루",
+      "Mixed grain shake"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "estimated",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_026",
+    "nameKo": "바나나우유",
+    "nameEn": "Banana milk",
+    "aliases": [
+      "빙그레 바나나우유",
+      "banana uyu"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "moderate"
+  },
+  {
+    "id": "beverage_027",
+    "nameKo": "펩시",
+    "nameEn": "Pepsi cola",
+    "aliases": [
+      "pepsi",
+      "콜라"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_028",
+    "nameKo": "코카콜라",
+    "nameEn": "Coca-Cola",
+    "aliases": [
+      "coca cola",
+      "coke",
+      "콜라"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_029",
+    "nameKo": "칠성사이다",
+    "nameEn": "Chilsung cider",
+    "aliases": [
+      "사이다",
+      "chilsung cider"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_030",
+    "nameKo": "스프라이트",
+    "nameEn": "Sprite",
+    "aliases": [
+      "sprite",
+      "사이다"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_031",
+    "nameKo": "포카리스웨트",
+    "nameEn": "Pocari Sweat",
+    "aliases": [
+      "pocari sweat",
+      "이온음료"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_032",
+    "nameKo": "게토레이",
+    "nameEn": "Gatorade",
+    "aliases": [
+      "gatorade",
+      "이온음료"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_033",
+    "nameKo": "몬스터",
+    "nameEn": "Monster Energy",
+    "aliases": [
+      "monster",
+      "에너지드링크"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  },
+  {
+    "id": "beverage_034",
+    "nameKo": "레드불",
+    "nameEn": "Red Bull",
+    "aliases": [
+      "red bull",
+      "에너지드링크"
+    ],
+    "cuisine": "beverage",
+    "category": "drink",
+    "subcategory": "음료",
+    "dataQuality": "rough",
+    "riskTag": "high"
+  }
+]
